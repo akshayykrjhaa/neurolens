@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --paper: #edf2f4;
+  --surface: #ffffff;
+  --ink: #0e2236;
+  --ink-soft: #465b6f;
+  --line: #c6d3db;
+  --teal: #0b6e7c;
+  --teal-deep: #084f5a;
+  --teal-wash: #dcebee;
+  --film: #07121c;
+  --film-line: #24394b;
+  --film-text: #b9c9d6;
+  --caution: #7a4300;
+  --caution-wash: #fff0d2;
+  --danger: #a32020;
+  --danger-wash: #fde8e6;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-4: #f2a600;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-teal: var(--teal);
+  --color-teal-deep: var(--teal-deep);
+  --color-teal-wash: var(--teal-wash);
+  --color-film: var(--film);
+  --color-film-line: var(--film-line);
+  --color-film-text: var(--film-text);
+  --color-caution: var(--caution);
+  --color-caution-wash: var(--caution-wash);
+  --color-danger: var(--danger);
+  --color-danger-wash: var(--danger-wash);
+  --font-sans: var(--font-atkinson), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 3px;
+  }
+
+  .on-film :focus-visible {
+    outline-color: #7fd6e2;
+  }
+}
+
+/* One sweep across the film while a scan is being read. */
+@keyframes sweep {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(400%);
+  }
+}
+
+.sweep {
+  animation: sweep 1.6s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    font-size: 11pt;
+  }
+
+  .film-print {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

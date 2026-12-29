@@ -1,0 +1,66 @@
+[
+  {
+    "id": "glioma-1",
+    "label": "Glioma",
+    "image": "/samples/glioma-1.png",
+    "heatmap": "/samples/glioma-1-heat.png",
+    "predicted": "Glioma",
+    "confidence": 0.9808
+  },
+  {
+    "id": "glioma-2",
+    "label": "Glioma",
+    "image": "/samples/glioma-2.png",
+    "heatmap": "/samples/glioma-2-heat.png",
+    "predicted": "Meningioma",
+    "confidence": 0.4304
+  },
+  {
+    "id": "healthy-1",
+    "label": "Healthy",
+    "image": "/samples/healthy-1.png",
+    "heatmap": "/samples/healthy-1-heat.png",
+    "predicted": "Healthy",
+    "confidence": 0.9964
+  },
+  {
+    "id": "healthy-2",
+    "label": "Healthy",
+    "image": "/samples/healthy-2.png",
+    "heatmap": "/samples/healthy-2-heat.png",
+    "predicted": "Healthy",
+    "confidence": 0.876
+  },
+  {
+    "id": "meningioma-1",
+    "label": "Meningioma",
+    "image": "/samples/meningioma-1.png",
+    "heatmap": "/samples/meningioma-1-heat.png",
+    "predicted": "Pituitary Macroadenoma",
+    "confidence": 0.917
+  },
+  {
+    "id": "meningioma-2",
+    "label": "Meningioma",
+    "image": "/samples/meningioma-2.png",
+    "heatmap": "/samples/meningioma-2-heat.png",
+    "predicted": "Glioma",
+    "confidence": 0.4774
+  },
+  {
+    "id": "pituitary-macroadenoma-1",
+    "label": "Pituitary Macroadenoma",
+    "image": "/samples/pituitary-macroadenoma-1.png",
+    "heatmap": "/samples/pituitary-macroadenoma-1-heat.png",
+    "predicted": "Pituitary Macroadenoma",
+    "confidence": 0.7856
+  },
+  {
+    "id": "pituitary-macroadenoma-2",
+    "label": "Pituitary Macroadenoma",
+    "image": "/samples/pituitary-macroadenoma-2.png",
+    "heatmap": "/samples/pituitary-macroadenoma-2-heat.png",
+    "predicted": "Pituitary Macroadenoma",
+    "confidence": 0.877
+  }
+]
