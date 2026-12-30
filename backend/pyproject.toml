@@ -8,7 +8,7 @@ dependencies = [
     "pydantic>=2",
     "pydantic-settings>=2",
     "tensorflow>=2.20",
-    "numpy>=2",
+    "numpy>=2,<2.4",
     "pillow>=11",
     "scikit-learn>=1.5",
 ]
